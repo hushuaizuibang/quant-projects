@@ -1,0 +1,116 @@
+{
+  "config": {
+    "data": {
+      "source": "synthetic",
+      "min1_dir": "data/cache/min1",
+      "cache_dir": "data/cache",
+      "start_date": 20230103,
+      "end_date": 20241231,
+      "synthetic_symbols": 400,
+      "synthetic_days": 360,
+      "seed": 42,
+      "boards": [
+        "主板"
+      ],
+      "limit_pct": {
+        "主板": 0.1,
+        "创业板": 0.2
+      },
+      "st_limit_pct": 0.05,
+      "n_jobs": 2
+    },
+    "trigger": {
+      "t_start": 935,
+      "t_end": 1450,
+      "ret_th": 0.03,
+      "vol_ratio_th": 2.0,
+      "min_amount": 20000000.0,
+      "hist_days": 5
+    },
+    "rule": {
+      "decision_time": 1430,
+      "max_pullback": 0.01,
+      "min_held_minutes": 60,
+      "exclude_touched_limit": false,
+      "top_k": 5,
+      "order_by": "trig",
+      "entry": "vwap_1m",
+      "sell": "next_open"
+    },
+    "model": {
+      "train_months": 12,
+      "min_train": 500,
+      "oof_folds": 3,
+      "params": {
+        "n_estimators": 200,
+        "learning_rate": 0.05,
+        "num_leaves": 15,
+        "min_child_samples": 50,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "verbose": -1
+      },
+      "gate_params": {
+        "n_estimators": 100,
+        "learning_rate": 0.05,
+        "num_leaves": 7,
+        "min_child_samples": 20,
+        "verbose": -1
+      },
+      "seed": 42
+    },
+    "backtest": {
+      "cost": 0.0015,
+      "trading_days": 244,
+      "capacity_share": 0.1
+    },
+    "robustness": {
+      "pullbacks": [
+        0.005,
+        0.01,
+        0.015,
+        0.02,
+        0.03
+      ],
+      "held_minutes": [
+        0,
+        30,
+        60,
+        90,
+        120
+      ],
+      "top_ks": [
+        3,
+        5,
+        10
+      ],
+      "decision_times": [
+        1400,
+        1430,
+        1450
+      ],
+      "entries": [
+        "vwap_1m",
+        "vwap_5m",
+        "high_5m",
+        "limit_queue"
+      ],
+      "liquidity_bins_wan": [
+        0,
+        20,
+        50,
+        100,
+        300,
+        1000,
+        1000000000000.0
+      ]
+    },
+    "output_dir": "outputs"
+  },
+  "trading_days": 360,
+  "backtest_days": 354,
+  "events": 2762,
+  "runtime_min": 0.97,
+  "note": "synthetic 数据只用于验证流程，不代表真实市场"
+}
