@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.parquet
+feat/
+life/
+work/
+*.b64
+.env
