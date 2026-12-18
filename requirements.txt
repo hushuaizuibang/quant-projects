@@ -1,0 +1,6 @@
+polars==1.36.1
+numpy>=1.26
+pandas>=2.0
+pyarrow>=14
+matplotlib>=3.8
+pytest>=8

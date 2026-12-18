@@ -1,0 +1,18 @@
+[project]
+name = "cancel-order-factors"
+version = "0.3.0"
+description = "Level 2 高频撤单因子复现（广发 / 西部 / 开源），含数据校验、因子、IC 检验、Q1 回测与因子合成"
+requires-python = ">=3.10"
+dependencies = [
+    "polars==1.36.1",
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "pyarrow>=14",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
