@@ -1,0 +1,21 @@
+# 原始目录参考 · 强势股尾盘延续策略
+
+保留项目创建时粘贴的目录、提交说明和链接。时间沿用粘贴时的相对标记。该策略的提交历史和结论仅属于原项目。
+
+| 名称 | 提交说明 | 时间 |
+|---|---|---|
+| [..](https://github.com/hushuaizuibang/quant-projects/tree/main) | | |
+| [backtest](https://github.com/hushuaizuibang/quant-projects/tree/main/%E5%BC%BA%E5%8A%BF%E8%82%A1%E5%B0%BE%E7%9B%98%E5%BB%B6%E7%BB%AD%E7%AD%96%E7%95%A5/backtest) | [强势股尾盘延续策略：回测引擎 backtest](https://github.com/hushuaizuibang/quant-projects/commit/022b46aad186c014efa2f384dd090bc6a4a69507) | last week |
+| [data](https://github.com/hushuaizuibang/quant-projects/tree/main/%E5%BC%BA%E5%8A%BF%E8%82%A1%E5%B0%BE%E7%9B%98%E5%BB%B6%E7%BB%AD%E7%AD%96%E7%95%A5/data) | [强势股尾盘延续策略：数据模块 data](https://github.com/hushuaizuibang/quant-projects/commit/2657388c6828f7b4bb6409e6929677b066607652) | last week |
+| [docs](https://github.com/hushuaizuibang/quant-projects/tree/main/%E5%BC%BA%E5%8A%BF%E8%82%A1%E5%B0%BE%E7%9B%98%E5%BB%B6%E7%BB%AD%E7%AD%96%E7%95%A5/docs) | [强势股尾盘延续策略：研究记录 docs](https://github.com/hushuaizuibang/quant-projects/commit/b46163a62d9bface0287567b4aec76b84245951e) | last week |
+| [factors](https://github.com/hushuaizuibang/quant-projects/tree/main/%E5%BC%BA%E5%8A%BF%E8%82%A1%E5%B0%BE%E7%9B%98%E5%BB%B6%E7%BB%AD%E7%AD%96%E7%95%A5/factors) | [强势股尾盘延续策略：触发与状态 factors](https://github.com/hushuaizuibang/quant-projects/commit/e768e4fd7bb1cb559055f45f4a124048820ac80a) | last week |
+| [model](https://github.com/hushuaizuibang/quant-projects/tree/main/%E5%BC%BA%E5%8A%BF%E8%82%A1%E5%B0%BE%E7%9B%98%E5%BB%B6%E7%BB%AD%E7%AD%96%E7%95%A5/model) | [强势股尾盘延续策略：两步模型 model](https://github.com/hushuaizuibang/quant-projects/commit/9fdebe97d2838c028007ea39a35ba2de1243a856) | last week |
+| [outputs](https://github.com/hushuaizuibang/quant-projects/tree/main/%E5%BC%BA%E5%8A%BF%E8%82%A1%E5%B0%BE%E7%9B%98%E5%BB%B6%E7%BB%AD%E7%AD%96%E7%95%A5/outputs) | [强势股尾盘延续策略：合成数据验收结果 outputs](https://github.com/hushuaizuibang/quant-projects/commit/4c4f42954def48e78af1dfe16929a41f6bb62b42) | last week |
+| [tests](https://github.com/hushuaizuibang/quant-projects/tree/main/%E5%BC%BA%E5%8A%BF%E8%82%A1%E5%B0%BE%E7%9B%98%E5%BB%B6%E7%BB%AD%E7%AD%96%E7%95%A5/tests) | [强势股尾盘延续策略：测试 tests](https://github.com/hushuaizuibang/quant-projects/commit/435dbedeff74ad2f0e99e0207aff40bd093ba9f0) | last week |
+| [README.md](https://github.com/hushuaizuibang/quant-projects/blob/main/%E5%BC%BA%E5%8A%BF%E8%82%A1%E5%B0%BE%E7%9B%98%E5%BB%B6%E7%BB%AD%E7%AD%96%E7%95%A5/README.md) | [README: 第十一次迭代 - 2026 优化与容量检验，结论无实盘价值](https://github.com/hushuaizuibang/quant-projects/commit/39bb5a78b35bdf9a9b047e4f9d1fed31d5b990aa) | last week |
+| [Strategy_Spec.md](https://github.com/hushuaizuibang/quant-projects/blob/main/%E5%BC%BA%E5%8A%BF%E8%82%A1%E5%B0%BE%E7%9B%98%E5%BB%B6%E7%BB%AD%E7%AD%96%E7%95%A5/Strategy_Spec.md) | [强势股尾盘延续策略：说明文档与主程序](https://github.com/hushuaizuibang/quant-projects/commit/e181dec7a6320655f186fddc4e46d7f8ba73855a) | last week |
+| [config.py](https://github.com/hushuaizuibang/quant-projects/blob/main/%E5%BC%BA%E5%8A%BF%E8%82%A1%E5%B0%BE%E7%9B%98%E5%BB%B6%E7%BB%AD%E7%AD%96%E7%95%A5/config.py) | [强势股尾盘延续策略：说明文档与主程序](https://github.com/hushuaizuibang/quant-projects/commit/e181dec7a6320655f186fddc4e46d7f8ba73855a) | last week |
+| [main.py](https://github.com/hushuaizuibang/quant-projects/blob/main/%E5%BC%BA%E5%8A%BF%E8%82%A1%E5%B0%BE%E7%9B%98%E5%BB%B6%E7%BB%AD%E7%AD%96%E7%95%A5/main.py) | [强势股尾盘延续策略：说明文档与主程序](https://github.com/hushuaizuibang/quant-projects/commit/e181dec7a6320655f186fddc4e46d7f8ba73855a) | last week |
+| [pyproject.toml](https://github.com/hushuaizuibang/quant-projects/blob/main/%E5%BC%BA%E5%8A%BF%E8%82%A1%E5%B0%BE%E7%9B%98%E5%BB%B6%E7%BB%AD%E7%AD%96%E7%95%A5/pyproject.toml) | [强势股尾盘延续策略：说明文档与主程序](https://github.com/hushuaizuibang/quant-projects/commit/e181dec7a6320655f186fddc4e46d7f8ba73855a) | last week |
+| [reporting.py](https://github.com/hushuaizuibang/quant-projects/blob/main/%E5%BC%BA%E5%8A%BF%E8%82%A1%E5%B0%BE%E7%9B%98%E5%BB%B6%E7%BB%AD%E7%AD%96%E7%95%A5/reporting.py) | [强势股尾盘延续策略：说明文档与主程序](https://github.com/hushuaizuibang/quant-projects/commit/e181dec7a6320655f186fddc4e46d7f8ba73855a) | last week |
+| [requirements.txt](https://github.com/hushuaizuibang/quant-projects/blob/main/%E5%BC%BA%E5%8A%BF%E8%82%A1%E5%B0%BE%E7%9B%98%E5%BB%B6%E7%BB%AD%E7%AD%96%E7%95%A5/requirements.txt) | | |

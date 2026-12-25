@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auction-factor-lab"
+version = "1.0.0"
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+description = "A-share auction factor research and execution replay"
+
+[tool.setuptools]
+packages = ["data", "model", "backtest", "factors"]
+py-modules = ["config", "main", "reporting"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
