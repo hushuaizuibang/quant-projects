@@ -1,0 +1,6 @@
+numpy>=1.24
+polars>=1.0
+pyarrow>=14.0
+lightgbm>=4.0
+matplotlib>=3.7
+pytest>=7.0

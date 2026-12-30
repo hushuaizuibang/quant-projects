@@ -1,0 +1,121 @@
+{
+  "note": "synthetic 数据只用于验证流程，不代表真实市场",
+  "trading_days": 480,
+  "first_trade_day": 20230815,
+  "candidates": 58980,
+  "runtime_min": 4.1,
+  "config": {
+    "data": {
+      "source": "synthetic",
+      "min1_dir": "data/min1",
+      "theme_file": "data/themes.parquet",
+      "cache_dir": "data/cache",
+      "start_date": 20230103,
+      "end_date": 20261231,
+      "synthetic_symbols": 400,
+      "synthetic_days": 480,
+      "synthetic_themes": 24,
+      "seed": 42
+    },
+    "entry": {
+      "levels": [
+        0.94,
+        0.95,
+        0.96
+      ],
+      "first_minute": 2,
+      "last_minute": 230,
+      "chase_band": 0.01
+    },
+    "exit": {
+      "high_open": [
+        "open",
+        "hold"
+      ],
+      "trail": [
+        0.02,
+        0.04
+      ],
+      "low_open": [
+        [
+          0,
+          0.0
+        ],
+        [
+          30,
+          0.02
+        ],
+        [
+          120,
+          0.04
+        ],
+        [
+          235,
+          0.04
+        ]
+      ],
+      "gap_high": 0.03,
+      "tail_minute": 235
+    },
+    "model": {
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "min_train": 300,
+      "clip": 25.0,
+      "predict_from_day": 100,
+      "trade_from_day": 160,
+      "n_jobs": 2
+    },
+    "rule": {
+      "level": 0.95,
+      "target": "tail",
+      "breadth": 0.4,
+      "need_prev": false,
+      "share": 0.05,
+      "window": 120,
+      "min_days": 40,
+      "exit": [
+        "hold",
+        0.02,
+        120,
+        0.04
+      ]
+    },
+    "account": {
+      "cash": 200000.0,
+      "slots": 5,
+      "per_trade": 40000.0
+    },
+    "search": {
+      "targets": [
+        "tail",
+        "state"
+      ],
+      "breadths": [
+        0.0,
+        0.4,
+        0.5
+      ],
+      "need_prev": [
+        false,
+        true
+      ],
+      "shares": [
+        0.02,
+        0.05,
+        0.1
+      ],
+      "weights": [
+        0.2,
+        0.3,
+        0.5
+      ],
+      "min_trades": 15,
+      "shuffles": 20
+    },
+    "output_dir": "outputs"
+  }
+}

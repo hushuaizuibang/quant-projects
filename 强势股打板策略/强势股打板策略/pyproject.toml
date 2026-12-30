@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "limit-up-chasing-research"
+version = "1.0.0"
+description = "A-share near-limit-up T+1 strategy research: two-step expected-return model with leakage-aware validation"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "polars>=1.0",
+  "pyarrow>=14.0",
+  "lightgbm>=4.0",
+  "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["."]
